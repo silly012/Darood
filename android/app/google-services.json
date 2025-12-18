@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "232432214767",
+    "project_id": "daroodsharif-36855",
+    "storage_bucket": "daroodsharif-36855.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:232432214767:android:7d5b85c1d5a1d8eb62f11a",
+        "android_client_info": {
+          "package_name": "com.app.dailyduroodshareef"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArMN4JCvGV44IAIBZ2JBIeddvKRT4fkpI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
